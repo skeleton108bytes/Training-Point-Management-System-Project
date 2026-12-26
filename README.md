@@ -1,4 +1,3 @@
-```markdown
 # Training Point Management System (UEL Engage AI)
 
 Hệ thống quản lý Điểm Rèn Luyện (ĐRL) thông minh dành cho sinh viên trường Đại học Kinh tế - Luật (UEL), tích hợp trí tuệ nhân tạo (AI) trong việc đề xuất hoạt động, kiểm duyệt minh chứng tự động bằng OCR và hỗ trợ cố vấn học tập theo dõi sinh viên.
@@ -79,7 +78,3 @@ Hệ thống được mô hình hóa chi tiết từ mức tổng quan (**System
 
 * **Nghiệp vụ & Quy trình:** Hệ thống tổng hợp danh sách sinh viên và điểm ĐRL lên Advisor Dashboard. CVHT theo dõi sinh viên cần hỗ trợ, lọc danh sách, lựa chọn sinh viên và soạn nội dung gửi SMS/Email nhắc nhở trực tiếp qua hệ thống.
 * **Các lớp chính (`cd_f9.png`):** `AdvisorDashboard`, `Advisor`, `Student`, `StudentAlert`, `ConsultationLog`, `NotificationService`.
-
-```
-
-```
